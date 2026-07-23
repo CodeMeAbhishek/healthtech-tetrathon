@@ -36,17 +36,13 @@ HealthTech Companion runs a **full AI triage pipeline entirely inside your brows
 
 ## App Screenshots
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
+| Dashboard | Symptom Triage |
+| :---: | :---: |
+| <img src="screenshots/dashboard.png" width="280" alt="Dashboard" /> | <img src="screenshots/triage.png" width="280" alt="Symptom Triage" /> |
 
-### Symptom Triage
-![Symptom Triage](screenshots/triage.png)
-
-### Diabetes Tracker with Alert
-![Diabetes Tracker](screenshots/tracker.png)
-
-### Clinician Summary Report
-![Clinician Summary](screenshots/summary.png)
+| Diabetes Tracker with Alert | Clinician Summary Report |
+| :---: | :---: |
+| <img src="screenshots/tracker.png" width="280" alt="Diabetes Tracker" /> | <img src="screenshots/summary.png" width="280" alt="Clinician Summary" /> |
 
 ---
 
